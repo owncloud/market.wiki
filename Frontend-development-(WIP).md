@@ -18,7 +18,7 @@ The front end section is based on the [Vue.js 2.0](https://vuejs.org/) and [UIki
 
 ### Js- / Vue-development
 
-The base App and all its components are written in *.vue files. The latter are to be placed in the /src/components folder. API calls are handled using the [Axios HTTP client](https://www.npmjs.com/package/axios) and should remain in the main Vue instance.
+The base App and all its components are written in *.vue files. The latter are to be placed in the /src/components folder. API calls are handled using the [Axios HTTP client](https://www.npmjs.com/package/axios) and should remain in the store. (See store.js, VUEX)
 
 _Make sure to scope component css: `<style lang="[...]" scoped>` to prevent propagation to "unwanted places"_
 
