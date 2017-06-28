@@ -19,3 +19,6 @@ The same goes for `…/api/bundles` since the bundle also contains all detail da
 ## Proposal
 
 I overhauled the apps and bundles API in the following two pages to minimse loading times and allow for future features such as lazy loading, and fast app views.
+
+- https://github.com/owncloud/market/wiki/Handling-Apps
+- https://github.com/owncloud/market/wiki/Handling-Bundles
