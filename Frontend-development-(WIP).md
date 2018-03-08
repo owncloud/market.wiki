@@ -6,7 +6,7 @@ The front end section is based on the [Vue.js 2.0](https://vuejs.org/) and [UIki
 
 ### Setup
 
-1. Change to the `/app/market` folder and install all dependencies and run:
+1. Change to the `/apps/market` folder and install all dependencies and run:
 
 `npm install`
 
